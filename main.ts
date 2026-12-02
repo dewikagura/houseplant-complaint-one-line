@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// A thirsty houseplant texts its owner after a week without water —
-// that is the whole entry. Fifteen words, eighty-nine characters, one
-// dry comparison: parched soil with the crunch of a digestive biscuit.
+// The Houseplant's Complaint, One Line — a parched houseplant texts its
+// owner after seven days with no water. 15 words, 89 characters, one
+// sentence on either side of a dry simile: this file IS the message.
 const LINE =
   "My soil cracked on Wednesday. It now has the structural integrity of a digestive biscuit.";
 

@@ -15,8 +15,8 @@ water, written by `main.ts` to `/output/entry.txt`.
 
 > My soil cracked on Wednesday. It now has the structural integrity of a digestive biscuit.
 
-15 words, 89 characters. A dry complaint in the plant's own voice: the soil
-cracked, and the neglect is measured in the most deadpan unit available — a
+15 words, 89 characters. The plant grumbles in its own voice over cracked
+soil, and the week of neglect gets sized in the driest unit imaginable — a
 digestive biscuit. No plea, no pun, no recycled plant joke; the strongest
 word, "biscuit", lands last.
 
